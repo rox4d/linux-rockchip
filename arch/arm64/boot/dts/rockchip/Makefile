@@ -603,6 +603,7 @@ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-roc-pc.dtb
 dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-rock-5a.dtb
 dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-rock-5c.dtb
 dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-youyeetoo-r1.dtb
+dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-kinhank-x5-pro.dtb
 
 subdir-y := $(dts-dirs) overlay
 
